@@ -1,3 +1,5 @@
+![Misono Mika (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Misono Mika (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
